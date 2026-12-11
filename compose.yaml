@@ -4,6 +4,12 @@ services:
     restart: unless-stopped
     ports:
       - 80:80/tcp
+    volumes:
+      - /containers/nginx-ui/var_db_nginx-ui:/var/db/nginx-ui
+      - /containers/nginx-ui/usr_local_etc_nginx_sites-enabled:/usr/local/etc/nginx/sites-enabled
+      - /containers/nginx-ui/usr_local_etc_nginx_streams-available:/usr/local/etc/nginx/streams-available
+      - /containers/nginx-ui/usr_local_etc_nginx_streams-enabled:/usr/local/etc/nginx/streams-enabled
+      - /containers/nginx-ui/usr_local_etc_nginx_sites-available:/usr/local/etc/nginx/sites-available
     environment:
       TZ: ""
 x-daemonless:
@@ -16,6 +22,22 @@ x-daemonless:
   docs:
     ports:
       "80": Web UI
+    volumes:
+      /var/db/nginx-ui:
+        desc: Database, certificates and settings
+        level: primary
+      /usr/local/etc/nginx/sites-enabled:
+        desc: Enabled HTTP sites
+        level: primary
+      /usr/local/etc/nginx/streams-available:
+        desc: Stream configurations
+        level: primary
+      /usr/local/etc/nginx/streams-enabled:
+        desc: Enabled streams
+        level: primary
+      /usr/local/etc/nginx/sites-available:
+        desc: HTTP site configurations
+        level: primary
     env:
       TZ:
         desc: Timezone (IANA name)
