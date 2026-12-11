@@ -79,11 +79,11 @@ volumes:
 
 | Name | Owner | Group | Perm | Type | Mountpoint |
 | --- | --- | --- | --- | --- | --- |
-| appjail-09d07fdaa3-var_db_nginx-ui | `${PUID}` | `${PGID}` | - | - | /var/db/nginx-ui |
-| appjail-20c432643f-usr_local_etc_nginx_sites-enabled | `${PUID}` | `${PGID}` | - | - | /usr/local/etc/nginx/sites-enabled |
-| appjail-42213be782-usr_local_etc_nginx_streams-available | `${PUID}` | `${PGID}` | - | - | /usr/local/etc/nginx/streams-available |
-| appjail-803cb7fb10-usr_local_etc_nginx_streams-enabled | `${PUID}` | `${PGID}` | - | - | /usr/local/etc/nginx/streams-enabled |
-| appjail-d62c19947c-usr_local_etc_nginx_sites-available | `${PUID}` | `${PGID}` | - | - | /usr/local/etc/nginx/sites-available |
+| appjail-09d07fdaa3-var_db_nginx-ui | 0 | 0 | - | - | /var/db/nginx-ui |
+| appjail-20c432643f-usr_local_etc_nginx_sites-enabled | 0 | 0 | - | - | /usr/local/etc/nginx/sites-enabled |
+| appjail-42213be782-usr_local_etc_nginx_streams-available | 0 | 0 | - | - | /usr/local/etc/nginx/streams-available |
+| appjail-803cb7fb10-usr_local_etc_nginx_streams-enabled | 0 | 0 | - | - | /usr/local/etc/nginx/streams-enabled |
+| appjail-d62c19947c-usr_local_etc_nginx_sites-available | 0 | 0 | - | - | /usr/local/etc/nginx/sites-available |
 
 ## OCI Configuration
 
