@@ -1,6 +1,6 @@
 services:
   nginx-ui:
-    image: ghcr.io/appjail-makejails/nginx-ui:15.1
+    image: ghcr.io/appjail-makejails/nginx-ui:15.2
     restart: unless-stopped
     ports:
       - 80:80/tcp
